@@ -103,6 +103,42 @@ A simple To-Do application that helps users manage their daily tasks efficiently
 
 🔗 [View Project on GitHub](https://github.com/JaniduSathsara/To-Do-Application)
 
+### 🛒 6. Point of Sales (POS) System
+
+A Point of Sales System developed to manage sales transactions and simplify the billing process.
+
+**Features:**
+- Manage sales transactions.
+- Handle product information.
+- Calculate total prices.
+- Simplify the sales process.
+
+🔗 [View Project on GitHub](https://github.com/JaniduSathsara/Point-Of-Sales-System)
+
+### 🌦️ 7. Weather App
+
+A weather application developed to provide weather information based on the selected location.
+
+**Features:**
+- Display weather information.
+- Search weather by location.
+- Show current weather conditions.
+- Simple and user-friendly interface.
+
+🔗 [View Project on GitHub](https://github.com/JaniduSathsara/Weather-App)
+
+### 🚌 8. Bus Booking System
+
+A Bus Booking System developed to make the bus reservation process easier and more convenient.
+
+**Features:**
+- Manage bus booking information.
+- Handle passenger details.
+- Manage seat reservations.
+- Simplify the booking process.
+
+🔗 [View Project on GitHub](https://github.com/JaniduSathsara/Bus-Booking-System)
+
 ---
 
 ## 📖 Learning Resources
